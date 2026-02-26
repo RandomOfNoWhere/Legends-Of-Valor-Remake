@@ -1,0 +1,1677 @@
+[gd_scene load_steps=55 format=3 uid="uid://6533wiladyik"]
+
+[ext_resource type="Script" uid="uid://dstg0cib5xjdc" path="res://intro.gd" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://cx4b8ytysvuwc" path="res://scripts/world.gd" id="1_6iyjs"]
+[ext_resource type="Texture2D" uid="uid://nooyqwcgm343" path="res://textures/intro/BlankBlackScreen.png" id="2_h2yge"]
+[ext_resource type="Script" uid="uid://b2voh4a5skb28" path="res://scripts/main_menu.gd" id="3_1bvp3"]
+[ext_resource type="Texture2D" uid="uid://dop3calafup06" path="res://textures/main/MAINMENU.png" id="3_h2yge"]
+[ext_resource type="Script" uid="uid://cpuvnjm5ao6vr" path="res://scripts/new_char.gd" id="5_4c57u"]
+[ext_resource type="Texture2D" uid="uid://cmhx8t11fpgb6" path="res://textures/newChar/CHARACT.png" id="5_5vw27"]
+[ext_resource type="Script" uid="uid://c4dyfs4u2d7qb" path="res://scripts/main_game.gd" id="5_272bh"]
+[ext_resource type="FontFile" uid="uid://cqhyxxh3opx8c" path="res://font/PirataOne-Regular.ttf" id="6_7mycd"]
+[ext_resource type="Texture2D" uid="uid://dw8jhdpuli88c" path="res://textures/newChar/FemaleHuman.png" id="7_efxa6"]
+[ext_resource type="Texture2D" uid="uid://ds843c4pkqytt" path="res://textures/newChar/RacePickHuman.png" id="8_efxa6"]
+[ext_resource type="Texture2D" uid="uid://b7intsru11xg5" path="res://textures/newChar/MaleHair3.png" id="8_vivmo"]
+[ext_resource type="Texture2D" uid="uid://dof64s5fp0csb" path="res://textures/newChar/GenderPickFemale.png" id="9_dg77c"]
+[ext_resource type="Texture2D" uid="uid://cxdlxh762k6e3" path="res://textures/newChar/newChar0.png" id="10_w48qg"]
+[ext_resource type="Texture2D" uid="uid://tkap221tenlv" path="res://textures/newChar/newCharDone.png" id="11_vivmo"]
+[ext_resource type="Script" uid="uid://dwuqfofxhmsxo" path="res://scripts/new_char_town.gd" id="13_2cqfq"]
+[ext_resource type="Texture2D" uid="uid://ctltsjrbybbgo" path="res://textures/newChar/HUTS.png" id="14_ryguw"]
+[ext_resource type="Texture2D" uid="uid://l4xakeig28fx" path="res://textures/newChar/SEASIDE.png" id="15_d13ii"]
+[ext_resource type="Texture2D" uid="uid://diwg76lhc00ip" path="res://textures/newChar/CAVES.png" id="16_1u8w0"]
+[ext_resource type="Texture2D" uid="uid://bcedlnkxlgtkp" path="res://textures/newChar/NEWCAVE.png" id="17_0odxb"]
+[ext_resource type="Texture2D" uid="uid://c2x6r7hop65fc" path="res://textures/newChar/TEEPEE.png" id="18_lswn8"]
+[ext_resource type="Texture2D" uid="uid://c25nrecmvv6nx" path="res://textures/newChar/TREES.png" id="19_a6jrf"]
+[ext_resource type="Texture2D" uid="uid://cjbtasqdeq7pd" path="res://textures/ShopGeneralStore.png" id="21_4k2k6"]
+[ext_resource type="Texture2D" uid="uid://dc6t3koi5wn48" path="res://textures/ShopBlackSmith.png" id="22_0rl1p"]
+[ext_resource type="Texture2D" uid="uid://bj14xycsa7l3l" path="res://textures/options/OptionMenuBlank.png" id="23_htxhm"]
+[ext_resource type="Texture2D" uid="uid://ce1lttguef4ke" path="res://textures/main/MainScreenLeft.png" id="24_h8e4i"]
+[ext_resource type="Texture2D" uid="uid://btti1f4soucku" path="res://textures/options/OptionAutoCombatOff.png" id="24_jq2sk"]
+[ext_resource type="Texture2D" uid="uid://brjb2h336o68x" path="res://textures/options/OptionSoundOff.png" id="25_4k2k6"]
+[ext_resource type="Texture2D" uid="uid://0qw1007ux2sl" path="res://textures/main/MainScreenRight.png" id="25_4lmeg"]
+[ext_resource type="Texture2D" uid="uid://0lf3ipom6dx" path="res://textures/main/MainScreenLower.png" id="26_0cp0l"]
+[ext_resource type="Texture2D" uid="uid://wakhs0oot75j" path="res://textures/options/OptionAboutButton.png" id="26_0rl1p"]
+[ext_resource type="Texture2D" uid="uid://bweo1hln6vnxm" path="res://textures/main/MainViewTop.png" id="27_0n3wm"]
+[ext_resource type="Texture2D" uid="uid://dtkkqsidc24wr" path="res://textures/options/OptionFloorOn.png" id="27_ok6jj"]
+[ext_resource type="Texture2D" uid="uid://dwy6it16d5sok" path="res://textures/options/OptionVisonFull.png" id="28_facbu"]
+[ext_resource type="Texture2D" uid="uid://brcuog5jl67bj" path="res://textures/main/MainViewLower.png" id="28_qnost"]
+[ext_resource type="Texture2D" uid="uid://miajgw820c6p" path="res://textures/options/OptionFullSceen.png" id="29_b1qrp"]
+[ext_resource type="Texture2D" uid="uid://q18v8uce5r65" path="res://textures/main/MainViewLeft.png" id="29_wnkbs"]
+[ext_resource type="Texture2D" uid="uid://bxperonc0vsw1" path="res://textures/options/OptionLoadGame.png" id="30_come4"]
+[ext_resource type="Texture2D" uid="uid://b13vuga8122fm" path="res://textures/main/MainViewRight.png" id="30_f6a44"]
+[ext_resource type="Texture2D" uid="uid://by3wa4c675pis" path="res://textures/main/MainViewCenter.png" id="31_0cbny"]
+[ext_resource type="Texture2D" uid="uid://brm36s76ogxel" path="res://textures/options/OptionSaveGame.png" id="31_h8e4i"]
+[ext_resource type="Texture2D" uid="uid://dg255s388i6xu" path="res://textures/options/OptionExit.png" id="32_4lmeg"]
+[ext_resource type="Texture2D" uid="uid://bkd65efv8sohk" path="res://textures/main/MainToggleButton.png" id="32_qnost"]
+[ext_resource type="Texture2D" uid="uid://chwpgq1flkjv3" path="res://textures/main/SURROUND.png" id="33_wnkbs"]
+[ext_resource type="Script" uid="uid://xf3ngbl1cnry" path="res://scripts/dead.gd" id="35_ok6jj"]
+[ext_resource type="PackedScene" uid="uid://c2uafc685konp" path="res://player.tscn" id="37_facbu"]
+[ext_resource type="Script" uid="uid://dvajqrwi2evtb" path="res://scripts/guilds.gd" id="44_f6a44"]
+[ext_resource type="Texture2D" uid="uid://wjpld6v00l7e" path="res://textures/guilds/FLIP.png" id="45_0cbny"]
+[ext_resource type="Texture2D" uid="uid://b1f2voy8nhjxq" path="res://textures/dead/TOMBST.png" id="47_f6a44"]
+[ext_resource type="Script" uid="uid://c6fupsoscgtfq" path="res://data/map_database.gd" id="50_hrvbo"]
+[ext_resource type="Script" uid="uid://mw2a2gp241u3" path="res://texture_paint_menu.gd" id="52_6iyjs"]
+[ext_resource type="SQLiteDatabase" uid="uid://c0prvnpmnoh35" path="res://data/valor_inner_perimeter.sqlite" id="52_abqjc"]
+[ext_resource type="Script" uid="uid://bm08uaj7ickm5" path="res://scripts/HTMLDebugger.gd" id="52_blkrb"]
+[ext_resource type="Script" uid="uid://bcplkhdnuvtug" path="res://scripts/edit_panel.gd" id="53_abqjc"]
+
+[node name="LOV" type="Node3D" groups=["world"]]
+script = ExtResource("1_6iyjs")
+
+[node name="Floors" type="Node3D" parent="."]
+
+[node name="Walls" type="Node3D" parent="."]
+
+[node name="Sprites" type="Node3D" parent="."]
+
+[node name="Intro" type="Control" parent="."]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+script = ExtResource("1_0xm2m")
+
+[node name="HTMLDebugger" type="Node" parent="Intro"]
+script = ExtResource("52_blkrb")
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="Intro"]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+autoplay = true
+expand = true
+
+[node name="TextureRect" type="TextureRect" parent="Intro"]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("2_h2yge")
+expand_mode = 1
+
+[node name="MainMenu" type="Control" parent="."]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("3_1bvp3")
+
+[node name="TextureRect" type="TextureRect" parent="MainMenu"]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("3_h2yge")
+
+[node name="BtnPlayGame" type="Button" parent="MainMenu"]
+layout_mode = 0
+offset_left = 68.0
+offset_top = 511.0
+offset_right = 310.0
+offset_bottom = 626.0
+flat = true
+
+[node name="BtnNewGame" type="Button" parent="MainMenu"]
+layout_mode = 0
+offset_left = 356.0
+offset_top = 512.0
+offset_right = 598.0
+offset_bottom = 627.0
+flat = true
+
+[node name="BtnNewCharacter" type="Button" parent="MainMenu"]
+layout_mode = 0
+offset_left = 643.0
+offset_top = 513.0
+offset_right = 885.0
+offset_bottom = 628.0
+flat = true
+
+[node name="BtnQuit" type="Button" parent="MainMenu"]
+layout_mode = 0
+offset_left = 934.0
+offset_top = 551.0
+offset_right = 1117.0
+offset_bottom = 624.0
+flat = true
+
+[node name="BtnIntro" type="Button" parent="MainMenu"]
+layout_mode = 0
+offset_left = 720.0
+offset_top = 264.0
+offset_right = 784.0
+offset_bottom = 337.0
+flat = true
+
+[node name="NewChar" type="Control" parent="."]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("5_4c57u")
+
+[node name="TextureRect" type="TextureRect" parent="NewChar"]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("5_5vw27")
+expand_mode = 1
+
+[node name="TextureBody" type="TextureRect" parent="NewChar"]
+layout_mode = 0
+offset_left = 3.0
+offset_right = 357.0
+offset_bottom = 648.0
+texture = ExtResource("7_efxa6")
+
+[node name="TextureHair" type="TextureRect" parent="NewChar"]
+layout_mode = 0
+offset_left = 460.0
+offset_top = 51.0
+offset_right = 692.0
+offset_bottom = 259.0
+texture = ExtResource("8_vivmo")
+
+[node name="TexturePickRace" type="TextureRect" parent="NewChar"]
+layout_mode = 0
+offset_left = 935.0
+offset_top = 331.0
+offset_right = 1136.0
+offset_bottom = 473.0
+texture = ExtResource("8_efxa6")
+
+[node name="BtnHuman" type="Button" parent="NewChar"]
+layout_mode = 0
+offset_left = 936.0
+offset_top = 331.0
+offset_right = 1135.0
+offset_bottom = 378.0
+flat = true
+
+[node name="BtnColorSkin" type="Button" parent="NewChar"]
+layout_mode = 0
+offset_left = 1060.0
+offset_top = 77.0
+offset_right = 1135.0
+offset_bottom = 185.0
+flat = true
+
+[node name="BtnColorHair" type="Button" parent="NewChar"]
+layout_mode = 0
+offset_left = 880.0
+offset_top = 3.0
+offset_right = 1032.0
+offset_bottom = 70.0
+flat = true
+
+[node name="BtnHair" type="Button" parent="NewChar"]
+layout_mode = 0
+offset_left = 855.0
+offset_top = 72.0
+offset_right = 1048.0
+offset_bottom = 127.0
+flat = true
+
+[node name="BtnEyes" type="Button" parent="NewChar"]
+layout_mode = 0
+offset_left = 867.0
+offset_top = 121.0
+offset_right = 1037.0
+offset_bottom = 172.0
+flat = true
+
+[node name="BtnNose" type="Button" parent="NewChar"]
+layout_mode = 0
+offset_left = 914.0
+offset_top = 157.0
+offset_right = 985.0
+offset_bottom = 208.0
+flat = true
+
+[node name="BtnMouth" type="Button" parent="NewChar"]
+layout_mode = 0
+offset_left = 906.0
+offset_top = 209.0
+offset_right = 993.0
+offset_bottom = 237.0
+flat = true
+
+[node name="BtnFacialHair" type="Button" parent="NewChar"]
+layout_mode = 0
+offset_left = 906.0
+offset_top = 237.0
+offset_right = 993.0
+offset_bottom = 265.0
+flat = true
+
+[node name="BtnFinishChar" type="Button" parent="NewChar"]
+layout_mode = 0
+offset_left = 785.0
+offset_top = 268.0
+offset_right = 1150.0
+offset_bottom = 313.0
+flat = true
+
+[node name="BtnDwarf" type="Button" parent="NewChar"]
+layout_mode = 0
+offset_left = 937.0
+offset_top = 378.0
+offset_right = 1136.0
+offset_bottom = 427.0
+flat = true
+
+[node name="BtnElf" type="Button" parent="NewChar"]
+layout_mode = 0
+offset_left = 937.0
+offset_top = 427.0
+offset_right = 1136.0
+offset_bottom = 474.0
+flat = true
+
+[node name="TexturePickGender" type="TextureRect" parent="NewChar"]
+layout_mode = 0
+offset_left = 418.0
+offset_top = 566.0
+offset_right = 915.0
+offset_bottom = 615.0
+texture = ExtResource("9_dg77c")
+
+[node name="BtnMale" type="Button" parent="NewChar"]
+layout_mode = 0
+offset_left = 418.0
+offset_top = 564.0
+offset_right = 577.0
+offset_bottom = 614.0
+flat = true
+
+[node name="BtnReRoll" type="Button" parent="NewChar"]
+layout_mode = 0
+offset_left = 623.0
+offset_top = 576.0
+offset_right = 646.0
+offset_bottom = 605.0
+flat = true
+
+[node name="BtnFemale" type="Button" parent="NewChar"]
+layout_mode = 0
+offset_left = 702.0
+offset_top = 564.0
+offset_right = 916.0
+offset_bottom = 614.0
+flat = true
+
+[node name="TextureStr1" type="TextureRect" parent="NewChar"]
+layout_mode = 0
+offset_left = 897.0
+offset_top = 334.0
+offset_right = 927.0
+offset_bottom = 364.0
+texture = ExtResource("10_w48qg")
+
+[node name="TextureStr2" type="TextureRect" parent="NewChar"]
+layout_mode = 0
+offset_left = 865.0
+offset_top = 334.0
+offset_right = 895.0
+offset_bottom = 364.0
+texture = ExtResource("10_w48qg")
+
+[node name="TextureInt1" type="TextureRect" parent="NewChar"]
+layout_mode = 0
+offset_left = 897.0
+offset_top = 376.0
+offset_right = 927.0
+offset_bottom = 406.0
+texture = ExtResource("10_w48qg")
+
+[node name="TextureInt2" type="TextureRect" parent="NewChar"]
+layout_mode = 0
+offset_left = 865.0
+offset_top = 376.0
+offset_right = 895.0
+offset_bottom = 406.0
+texture = ExtResource("10_w48qg")
+
+[node name="TextureHealth1" type="TextureRect" parent="NewChar"]
+layout_mode = 0
+offset_left = 897.0
+offset_top = 418.0
+offset_right = 927.0
+offset_bottom = 448.0
+texture = ExtResource("10_w48qg")
+
+[node name="TextureHealth2" type="TextureRect" parent="NewChar"]
+layout_mode = 0
+offset_left = 865.0
+offset_top = 418.0
+offset_right = 895.0
+offset_bottom = 448.0
+texture = ExtResource("10_w48qg")
+
+[node name="TextureSpeed1" type="TextureRect" parent="NewChar"]
+layout_mode = 0
+offset_left = 897.0
+offset_top = 458.0
+offset_right = 927.0
+offset_bottom = 488.0
+texture = ExtResource("10_w48qg")
+
+[node name="TextureSpeed2" type="TextureRect" parent="NewChar"]
+layout_mode = 0
+offset_left = 865.0
+offset_top = 458.0
+offset_right = 895.0
+offset_bottom = 488.0
+texture = ExtResource("10_w48qg")
+
+[node name="TextureInherit1" type="TextureRect" parent="NewChar"]
+layout_mode = 0
+offset_left = 835.0
+offset_top = 504.0
+offset_right = 865.0
+offset_bottom = 534.0
+texture = ExtResource("10_w48qg")
+
+[node name="TextureInherit2" type="TextureRect" parent="NewChar"]
+layout_mode = 0
+offset_left = 897.0
+offset_top = 504.0
+offset_right = 927.0
+offset_bottom = 534.0
+texture = ExtResource("10_w48qg")
+
+[node name="TextureInherit3" type="TextureRect" parent="NewChar"]
+layout_mode = 0
+offset_left = 865.0
+offset_top = 504.0
+offset_right = 895.0
+offset_bottom = 534.0
+texture = ExtResource("10_w48qg")
+
+[node name="Finished" type="Control" parent="NewChar"]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureDoneYesNo" type="TextureRect" parent="NewChar/Finished"]
+layout_mode = 0
+offset_left = 442.0
+offset_top = 262.0
+offset_right = 714.0
+offset_bottom = 368.0
+texture = ExtResource("11_vivmo")
+
+[node name="BtnDoneYes" type="Button" parent="NewChar/Finished"]
+layout_mode = 0
+offset_left = 567.0
+offset_top = 312.0
+offset_right = 692.0
+offset_bottom = 357.0
+flat = true
+
+[node name="BtnDoneNo" type="Button" parent="NewChar/Finished"]
+layout_mode = 0
+offset_left = 466.0
+offset_top = 311.0
+offset_right = 557.0
+offset_bottom = 358.0
+flat = true
+
+[node name="NewCharTown" type="Control" parent="."]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("13_2cqfq")
+
+[node name="Huts" type="Control" parent="NewCharTown"]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureRect" type="TextureRect" parent="NewCharTown/Huts"]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("14_ryguw")
+expand_mode = 1
+
+[node name="BtnBlacksmith" type="Button" parent="NewCharTown/Huts"]
+layout_mode = 0
+offset_left = 306.0
+offset_top = 249.0
+offset_right = 574.0
+offset_bottom = 416.0
+flat = true
+
+[node name="BtnGeneralStore" type="Button" parent="NewCharTown/Huts"]
+layout_mode = 0
+offset_left = 739.0
+offset_top = 341.0
+offset_right = 1151.0
+offset_bottom = 564.0
+flat = true
+
+[node name="BtnLeaveVillage" type="Button" parent="NewCharTown/Huts"]
+layout_mode = 0
+offset_top = 3.0
+offset_right = 1148.0
+offset_bottom = 212.0
+flat = true
+
+[node name="Seaside" type="Control" parent="NewCharTown"]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureRect" type="TextureRect" parent="NewCharTown/Seaside"]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("15_d13ii")
+expand_mode = 1
+
+[node name="BtnBlacksmith" type="Button" parent="NewCharTown/Seaside/TextureRect"]
+layout_mode = 0
+offset_left = 306.0
+offset_top = 249.0
+offset_right = 574.0
+offset_bottom = 416.0
+flat = true
+
+[node name="BtnGeneralStore" type="Button" parent="NewCharTown/Seaside/TextureRect"]
+layout_mode = 0
+offset_left = 739.0
+offset_top = 341.0
+offset_right = 1151.0
+offset_bottom = 564.0
+flat = true
+
+[node name="BtnLeaveVillage" type="Button" parent="NewCharTown/Seaside/TextureRect"]
+layout_mode = 0
+offset_top = 3.0
+offset_right = 1148.0
+offset_bottom = 212.0
+flat = true
+
+[node name="BtnBlacksmith" type="Button" parent="NewCharTown/Seaside"]
+layout_mode = 0
+offset_left = 199.0
+offset_top = 317.0
+offset_right = 488.0
+offset_bottom = 497.0
+flat = true
+
+[node name="BtnGeneralStore" type="Button" parent="NewCharTown/Seaside"]
+layout_mode = 0
+offset_left = 739.0
+offset_top = 341.0
+offset_right = 1151.0
+offset_bottom = 564.0
+flat = true
+
+[node name="BtnLeaveVillage" type="Button" parent="NewCharTown/Seaside"]
+layout_mode = 0
+offset_top = 3.0
+offset_right = 1148.0
+offset_bottom = 212.0
+flat = true
+
+[node name="Cave" type="Control" parent="NewCharTown"]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureRect" type="TextureRect" parent="NewCharTown/Cave"]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("16_1u8w0")
+expand_mode = 1
+
+[node name="BtnBlacksmith" type="Button" parent="NewCharTown/Cave"]
+layout_mode = 0
+offset_left = 126.0
+offset_top = 289.0
+offset_right = 242.0
+offset_bottom = 412.0
+flat = true
+
+[node name="BtnGeneralStore" type="Button" parent="NewCharTown/Cave"]
+layout_mode = 0
+offset_left = 876.0
+offset_top = 218.0
+offset_right = 1009.0
+offset_bottom = 354.0
+flat = true
+
+[node name="BtnLeaveVillage" type="Button" parent="NewCharTown/Cave"]
+layout_mode = 0
+offset_left = 254.0
+offset_top = 3.0
+offset_right = 694.0
+offset_bottom = 644.0
+flat = true
+
+[node name="NewCave" type="Control" parent="NewCharTown"]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureRect" type="TextureRect" parent="NewCharTown/NewCave"]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("17_0odxb")
+expand_mode = 1
+
+[node name="BtnBlacksmith" type="Button" parent="NewCharTown/NewCave"]
+layout_mode = 0
+offset_left = 844.0
+offset_top = 270.0
+offset_right = 1029.0
+offset_bottom = 468.0
+flat = true
+
+[node name="BtnGeneralStore" type="Button" parent="NewCharTown/NewCave"]
+layout_mode = 0
+offset_left = 135.0
+offset_top = 222.0
+offset_right = 380.0
+offset_bottom = 486.0
+flat = true
+
+[node name="BtnLeaveVillage" type="Button" parent="NewCharTown/NewCave"]
+layout_mode = 0
+offset_left = 504.0
+offset_top = 111.0
+offset_right = 769.0
+offset_bottom = 320.0
+flat = true
+
+[node name="Teepee" type="Control" parent="NewCharTown"]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureRect" type="TextureRect" parent="NewCharTown/Teepee"]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("18_lswn8")
+expand_mode = 1
+
+[node name="BtnBlacksmith" type="Button" parent="NewCharTown/Teepee"]
+layout_mode = 0
+offset_left = 886.0
+offset_top = 401.0
+offset_right = 1154.0
+offset_bottom = 648.0
+flat = true
+
+[node name="BtnGeneralStore" type="Button" parent="NewCharTown/Teepee"]
+layout_mode = 0
+offset_left = 451.0
+offset_top = 332.0
+offset_right = 690.0
+offset_bottom = 555.0
+flat = true
+
+[node name="BtnLeaveVillage" type="Button" parent="NewCharTown/Teepee"]
+layout_mode = 0
+offset_top = 120.0
+offset_right = 1150.0
+offset_bottom = 380.0
+flat = true
+
+[node name="Trees" type="Control" parent="NewCharTown"]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureRect" type="TextureRect" parent="NewCharTown/Trees"]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("19_a6jrf")
+expand_mode = 1
+
+[node name="BtnBlacksmith" type="Button" parent="NewCharTown/Trees"]
+layout_mode = 0
+offset_left = 219.0
+offset_top = 272.0
+offset_right = 374.0
+offset_bottom = 494.0
+flat = true
+
+[node name="BtnGeneralStore" type="Button" parent="NewCharTown/Trees"]
+layout_mode = 0
+offset_left = 461.0
+offset_top = 258.0
+offset_right = 671.0
+offset_bottom = 481.0
+flat = true
+
+[node name="BtnLeaveVillage" type="Button" parent="NewCharTown/Trees"]
+layout_mode = 0
+offset_top = 3.0
+offset_right = 1148.0
+offset_bottom = 212.0
+flat = true
+
+[node name="LblIntroTextA" type="Label" parent="NewCharTown"]
+visible = false
+layout_mode = 0
+offset_left = 184.0
+offset_top = 389.0
+offset_right = 395.0
+offset_bottom = 622.0
+scale = Vector2(1.8, 0.77)
+theme_override_colors/font_color = Color(0.992172, 0.992172, 0.329259, 1)
+theme_override_colors/font_shadow_color = Color(0.823636, 0.254994, 0, 1)
+theme_override_fonts/font = ExtResource("6_7mycd")
+theme_override_font_sizes/font_size = 34
+text = "Fathers name:
+Fathers Trade:
+Place Of birth:
+
+Enter your name:"
+vertical_alignment = 1
+
+[node name="LblIntroTextA2" type="Label" parent="NewCharTown"]
+visible = false
+layout_mode = 0
+offset_left = 598.0
+offset_top = 391.0
+offset_right = 809.0
+offset_bottom = 530.0
+scale = Vector2(1.8, 0.77)
+theme_override_colors/font_color = Color(0.992172, 0.992172, 0.329259, 1)
+theme_override_colors/font_shadow_color = Color(0.823636, 0.254994, 0, 1)
+theme_override_fonts/font = ExtResource("6_7mycd")
+theme_override_font_sizes/font_size = 34
+text = "Elvis Lionheart
+Woodsman
+Lobster Cove"
+vertical_alignment = 1
+
+[node name="LblGoWhere" type="Label" parent="NewCharTown"]
+visible = false
+layout_mode = 0
+offset_left = 435.0
+offset_top = 536.0
+offset_right = 581.0
+offset_bottom = 581.0
+scale = Vector2(1.8, 0.77)
+theme_override_colors/font_color = Color(0.992172, 0.992172, 0.329259, 1)
+theme_override_colors/font_shadow_color = Color(0.823636, 0.254994, 0, 1)
+theme_override_fonts/font = ExtResource("6_7mycd")
+theme_override_font_sizes/font_size = 34
+text = "0150"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextEnterName" type="TextEdit" parent="NewCharTown"]
+visible = false
+layout_mode = 0
+offset_left = 597.0
+offset_top = 535.0
+offset_right = 914.0
+offset_bottom = 570.0
+
+[node name="GeneralStore" type="Control" parent="NewCharTown"]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureRect" type="TextureRect" parent="NewCharTown/GeneralStore"]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("21_4k2k6")
+expand_mode = 1
+
+[node name="BtnBuy" type="Button" parent="NewCharTown/GeneralStore"]
+layout_mode = 0
+offset_left = 793.0
+offset_top = 454.0
+offset_right = 971.0
+offset_bottom = 537.0
+flat = true
+
+[node name="BtnCostumeB1" type="Button" parent="NewCharTown/GeneralStore"]
+layout_mode = 0
+offset_left = 409.0
+offset_top = 36.0
+offset_right = 594.0
+offset_bottom = 369.0
+flat = true
+expand_icon = true
+
+[node name="BtnCostumeB2" type="Button" parent="NewCharTown/GeneralStore"]
+layout_mode = 0
+offset_left = 599.0
+offset_top = 29.0
+offset_right = 779.0
+offset_bottom = 369.0
+flat = true
+expand_icon = true
+
+[node name="BtnCostumeB3" type="Button" parent="NewCharTown/GeneralStore"]
+layout_mode = 0
+offset_left = 786.0
+offset_top = 31.0
+offset_right = 956.0
+offset_bottom = 373.0
+flat = true
+expand_icon = true
+
+[node name="BtnCancel" type="Button" parent="NewCharTown/GeneralStore"]
+layout_mode = 0
+offset_left = 976.0
+offset_top = 454.0
+offset_right = 1154.0
+offset_bottom = 537.0
+flat = true
+
+[node name="BtnExitShop" type="Button" parent="NewCharTown/GeneralStore"]
+layout_mode = 0
+offset_left = 833.0
+offset_top = 548.0
+offset_right = 1113.0
+offset_bottom = 631.0
+flat = true
+
+[node name="LblItemName" type="Label" parent="NewCharTown/GeneralStore"]
+layout_mode = 0
+offset_left = 623.0
+offset_top = 400.0
+offset_right = 900.0
+offset_bottom = 445.0
+scale = Vector2(1.8, 0.77)
+theme_override_colors/font_color = Color(0.808011, 0.808011, 0.808011, 1)
+theme_override_colors/font_shadow_color = Color(0.823636, 0.254994, 0, 1)
+theme_override_fonts/font = ExtResource("6_7mycd")
+theme_override_font_sizes/font_size = 34
+vertical_alignment = 1
+
+[node name="LblPriceBuy" type="Label" parent="NewCharTown/GeneralStore"]
+layout_mode = 0
+offset_left = 621.0
+offset_top = 465.0
+offset_right = 696.0
+offset_bottom = 510.0
+scale = Vector2(1.8, 0.77)
+theme_override_colors/font_color = Color(0.808011, 0.808011, 0.808011, 1)
+theme_override_colors/font_shadow_color = Color(0.823636, 0.254994, 0, 1)
+theme_override_fonts/font = ExtResource("6_7mycd")
+theme_override_font_sizes/font_size = 34
+text = "0150"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LblCurrentFunds" type="Label" parent="NewCharTown/GeneralStore"]
+layout_mode = 0
+offset_left = 622.0
+offset_top = 593.0
+offset_right = 697.0
+offset_bottom = 638.0
+scale = Vector2(1.8, 0.77)
+theme_override_colors/font_color = Color(0.808011, 0.808011, 0.808011, 1)
+theme_override_colors/font_shadow_color = Color(0.823636, 0.254994, 0, 1)
+theme_override_fonts/font = ExtResource("6_7mycd")
+theme_override_font_sizes/font_size = 34
+text = "0150"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BlackSmith" type="Control" parent="NewCharTown"]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureRect" type="TextureRect" parent="NewCharTown/BlackSmith"]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("22_0rl1p")
+expand_mode = 1
+
+[node name="BtnBuy" type="Button" parent="NewCharTown/BlackSmith"]
+layout_mode = 0
+offset_left = 793.0
+offset_top = 454.0
+offset_right = 971.0
+offset_bottom = 537.0
+flat = true
+
+[node name="BtnArmourB1" type="Button" parent="NewCharTown/BlackSmith"]
+layout_mode = 0
+offset_left = 418.0
+offset_top = 48.0
+offset_right = 594.0
+offset_bottom = 368.0
+flat = true
+expand_icon = true
+
+[node name="BtnArmourB2" type="Button" parent="NewCharTown/BlackSmith"]
+layout_mode = 0
+offset_left = 608.0
+offset_top = 45.0
+offset_right = 770.0
+offset_bottom = 369.0
+flat = true
+expand_icon = true
+
+[node name="BtnArmourB3" type="Button" parent="NewCharTown/BlackSmith"]
+layout_mode = 0
+offset_left = 770.0
+offset_top = 43.0
+offset_right = 948.0
+offset_bottom = 370.0
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="BtnCancel" type="Button" parent="NewCharTown/BlackSmith"]
+layout_mode = 0
+offset_left = 976.0
+offset_top = 454.0
+offset_right = 1154.0
+offset_bottom = 537.0
+flat = true
+
+[node name="BtnExitShop" type="Button" parent="NewCharTown/BlackSmith"]
+layout_mode = 0
+offset_left = 833.0
+offset_top = 548.0
+offset_right = 1113.0
+offset_bottom = 631.0
+flat = true
+
+[node name="LblItemName" type="Label" parent="NewCharTown/BlackSmith"]
+layout_mode = 0
+offset_left = 623.0
+offset_top = 400.0
+offset_right = 900.0
+offset_bottom = 445.0
+scale = Vector2(1.8, 0.77)
+theme_override_colors/font_color = Color(0.808011, 0.808011, 0.808011, 1)
+theme_override_colors/font_shadow_color = Color(0.823636, 0.254994, 0, 1)
+theme_override_fonts/font = ExtResource("6_7mycd")
+theme_override_font_sizes/font_size = 34
+vertical_alignment = 1
+
+[node name="LblPriceBuy" type="Label" parent="NewCharTown/BlackSmith"]
+layout_mode = 0
+offset_left = 621.0
+offset_top = 465.0
+offset_right = 696.0
+offset_bottom = 510.0
+scale = Vector2(1.8, 0.77)
+theme_override_colors/font_color = Color(0.808011, 0.808011, 0.808011, 1)
+theme_override_colors/font_shadow_color = Color(0.823636, 0.254994, 0, 1)
+theme_override_fonts/font = ExtResource("6_7mycd")
+theme_override_font_sizes/font_size = 34
+text = "0150"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LblCurrentFunds" type="Label" parent="NewCharTown/BlackSmith"]
+layout_mode = 0
+offset_left = 622.0
+offset_top = 593.0
+offset_right = 697.0
+offset_bottom = 638.0
+scale = Vector2(1.8, 0.77)
+theme_override_colors/font_color = Color(0.808011, 0.808011, 0.808011, 1)
+theme_override_colors/font_shadow_color = Color(0.823636, 0.254994, 0, 1)
+theme_override_fonts/font = ExtResource("6_7mycd")
+theme_override_font_sizes/font_size = 34
+text = "0150"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MainGame" type="Control" parent="."]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("5_272bh")
+
+[node name="Textures" type="Control" parent="MainGame"]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="MainLeft" type="TextureRect" parent="MainGame/Textures"]
+layout_mode = 0
+offset_right = 173.0
+offset_bottom = 441.0
+texture = ExtResource("24_h8e4i")
+
+[node name="MainRight" type="TextureRect" parent="MainGame/Textures"]
+layout_mode = 0
+offset_left = 979.0
+offset_right = 1152.0
+offset_bottom = 441.0
+texture = ExtResource("25_4lmeg")
+
+[node name="MainLower" type="TextureRect" parent="MainGame/Textures"]
+layout_mode = 0
+offset_top = 441.0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("26_0cp0l")
+
+[node name="MainViewTop" type="TextureRect" parent="MainGame/Textures"]
+layout_mode = 0
+offset_left = 230.0
+offset_right = 922.0
+offset_bottom = 52.0
+texture = ExtResource("27_0n3wm")
+
+[node name="MainViewBottum" type="TextureRect" parent="MainGame/Textures"]
+layout_mode = 0
+offset_left = 173.0
+offset_top = 376.0
+offset_right = 979.0
+offset_bottom = 441.0
+texture = ExtResource("28_qnost")
+
+[node name="MainViewLeft" type="TextureRect" parent="MainGame/Textures"]
+layout_mode = 0
+offset_left = 173.0
+offset_right = 230.0
+offset_bottom = 376.0
+texture = ExtResource("29_wnkbs")
+
+[node name="MainViewRight" type="TextureRect" parent="MainGame/Textures"]
+layout_mode = 0
+offset_left = 922.0
+offset_right = 979.0
+offset_bottom = 376.0
+texture = ExtResource("30_f6a44")
+
+[node name="MainViewCenter" type="TextureRect" parent="MainGame/Textures"]
+visible = false
+layout_mode = 0
+offset_left = 230.0
+offset_top = 48.0
+offset_right = 922.0
+offset_bottom = 376.0
+texture = ExtResource("31_0cbny")
+
+[node name="BtnViewSwap" type="Button" parent="MainGame/Textures"]
+layout_mode = 0
+offset_left = 544.0
+offset_top = -6.0
+offset_right = 608.0
+offset_bottom = 58.0
+icon = ExtResource("32_qnost")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="TextureRect" type="TextureRect" parent="MainGame"]
+visible = false
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("33_wnkbs")
+expand_mode = 1
+
+[node name="BtnThrow" type="Button" parent="MainGame"]
+layout_mode = 0
+offset_left = 1035.0
+offset_top = 440.0
+offset_right = 1152.0
+offset_bottom = 499.0
+flat = true
+
+[node name="BtnLookAtItem" type="Button" parent="MainGame"]
+layout_mode = 0
+offset_left = -1.0
+offset_top = 442.0
+offset_right = 116.0
+offset_bottom = 501.0
+flat = true
+
+[node name="BtnSettings" type="Button" parent="MainGame"]
+layout_mode = 0
+offset_left = -1.0
+offset_top = 591.0
+offset_right = 116.0
+offset_bottom = 650.0
+flat = true
+
+[node name="BtnDrop" type="Button" parent="MainGame"]
+layout_mode = 0
+offset_left = 1035.0
+offset_top = 589.0
+offset_right = 1152.0
+offset_bottom = 648.0
+flat = true
+
+[node name="LblMoneyGoods" type="Label" parent="MainGame"]
+layout_mode = 0
+offset_left = 1010.0
+offset_top = 22.0
+offset_right = 1071.0
+offset_bottom = 67.0
+scale = Vector2(1.8, 0.77)
+theme_override_colors/font_color = Color(0.992172, 0.992172, 0.329259, 1)
+theme_override_colors/font_shadow_color = Color(0.823636, 0.254994, 0, 1)
+theme_override_fonts/font = ExtResource("6_7mycd")
+theme_override_font_sizes/font_size = 34
+text = "0150"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LblChatBox" type="Label" parent="MainGame"]
+layout_mode = 0
+offset_left = 201.0
+offset_top = 382.0
+offset_right = 616.0
+offset_bottom = 434.0
+scale = Vector2(1.8, 0.77)
+theme_override_colors/font_color = Color(0.992172, 0.992172, 0.329259, 1)
+theme_override_colors/font_shadow_color = Color(0.823636, 0.254994, 0, 1)
+theme_override_fonts/font = ExtResource("6_7mycd")
+theme_override_font_sizes/font_size = 34
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TradeGoods" type="Control" parent="MainGame"]
+anchors_preset = 0
+offset_left = 1004.0
+offset_top = 24.0
+offset_right = 1124.0
+offset_bottom = 208.0
+
+[node name="BtnTradeGoodGem" type="Button" parent="MainGame/TradeGoods"]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 36.0
+offset_right = 56.0
+offset_bottom = 78.0
+flat = true
+
+[node name="BtnTradeGoodSpice" type="Button" parent="MainGame/TradeGoods"]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 36.0
+offset_right = 114.0
+offset_bottom = 78.0
+flat = true
+
+[node name="BtnTradeGoodPigment" type="Button" parent="MainGame/TradeGoods"]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 85.0
+offset_right = 56.0
+offset_bottom = 127.0
+flat = true
+
+[node name="BtnTradeGoodOre" type="Button" parent="MainGame/TradeGoods"]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 85.0
+offset_right = 114.0
+offset_bottom = 127.0
+flat = true
+
+[node name="BtnTradeGoodHide" type="Button" parent="MainGame/TradeGoods"]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 133.0
+offset_right = 56.0
+offset_bottom = 175.0
+flat = true
+
+[node name="BtnTradeGoodTar" type="Button" parent="MainGame/TradeGoods"]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 133.0
+offset_right = 114.0
+offset_bottom = 175.0
+flat = true
+
+[node name="ButtonSetA" type="Control" parent="MainGame"]
+anchors_preset = 0
+offset_left = 355.0
+offset_top = 442.0
+offset_right = 563.0
+offset_bottom = 636.0
+
+[node name="BtnGuilds" type="Button" parent="MainGame/ButtonSetA"]
+layout_mode = 0
+offset_left = 134.0
+offset_top = 128.0
+offset_right = 188.0
+offset_bottom = 179.0
+flat = true
+
+[node name="BtnBack" type="Button" parent="MainGame/ButtonSetA"]
+layout_mode = 0
+offset_left = 77.0
+offset_top = 128.0
+offset_right = 131.0
+offset_bottom = 179.0
+flat = true
+
+[node name="BtnRunForward" type="Button" parent="MainGame/ButtonSetA"]
+layout_mode = 0
+offset_left = 77.0
+offset_top = 74.0
+offset_right = 131.0
+offset_bottom = 125.0
+flat = true
+
+[node name="BtnLeft" type="Button" parent="MainGame/ButtonSetA"]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 74.0
+offset_right = 73.0
+offset_bottom = 125.0
+flat = true
+
+[node name="BtnTurnLeft" type="Button" parent="MainGame/ButtonSetA"]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 22.0
+offset_right = 73.0
+offset_bottom = 73.0
+flat = true
+
+[node name="BtnTurnRight" type="Button" parent="MainGame/ButtonSetA"]
+layout_mode = 0
+offset_left = 134.0
+offset_top = 22.0
+offset_right = 188.0
+offset_bottom = 73.0
+flat = true
+
+[node name="BtnRight" type="Button" parent="MainGame/ButtonSetA"]
+layout_mode = 0
+offset_left = 134.0
+offset_top = 74.0
+offset_right = 188.0
+offset_bottom = 125.0
+flat = true
+
+[node name="BtnForward" type="Button" parent="MainGame/ButtonSetA"]
+layout_mode = 0
+offset_left = 77.0
+offset_top = 22.0
+offset_right = 131.0
+offset_bottom = 73.0
+flat = true
+
+[node name="BtnTurnAround" type="Button" parent="MainGame/ButtonSetA"]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 128.0
+offset_right = 73.0
+offset_bottom = 179.0
+flat = true
+
+[node name="ButtonSetB" type="Control" parent="MainGame"]
+anchors_preset = 0
+offset_left = 579.0
+offset_top = 441.0
+offset_right = 794.0
+offset_bottom = 639.0
+
+[node name="BtnSleep" type="Button" parent="MainGame/ButtonSetB"]
+layout_mode = 0
+offset_left = 26.0
+offset_top = 129.0
+offset_right = 80.0
+offset_bottom = 180.0
+flat = true
+
+[node name="BtnMap" type="Button" parent="MainGame/ButtonSetB"]
+layout_mode = 0
+offset_left = 26.0
+offset_top = 75.0
+offset_right = 80.0
+offset_bottom = 126.0
+flat = true
+
+[node name="BtnAttackA" type="Button" parent="MainGame/ButtonSetB"]
+layout_mode = 0
+offset_left = 26.0
+offset_top = 23.0
+offset_right = 80.0
+offset_bottom = 74.0
+flat = true
+
+[node name="BtnAttackB" type="Button" parent="MainGame/ButtonSetB"]
+layout_mode = 0
+offset_left = 83.0
+offset_top = 23.0
+offset_right = 137.0
+offset_bottom = 74.0
+flat = true
+
+[node name="BtnAttackC" type="Button" parent="MainGame/ButtonSetB"]
+layout_mode = 0
+offset_left = 141.0
+offset_top = 23.0
+offset_right = 195.0
+offset_bottom = 74.0
+flat = true
+
+[node name="BtnMagicA" type="Button" parent="MainGame/ButtonSetB"]
+layout_mode = 0
+offset_left = 83.0
+offset_top = 75.0
+offset_right = 137.0
+offset_bottom = 126.0
+flat = true
+
+[node name="BtnMagicB" type="Button" parent="MainGame/ButtonSetB"]
+layout_mode = 0
+offset_left = 141.0
+offset_top = 75.0
+offset_right = 195.0
+offset_bottom = 126.0
+flat = true
+
+[node name="BtnTalk" type="Button" parent="MainGame/ButtonSetB"]
+layout_mode = 0
+offset_left = 141.0
+offset_top = 129.0
+offset_right = 195.0
+offset_bottom = 180.0
+flat = true
+
+[node name="BtnCombatUnknown" type="Button" parent="MainGame/ButtonSetB"]
+layout_mode = 0
+offset_left = 83.0
+offset_top = 129.0
+offset_right = 137.0
+offset_bottom = 180.0
+flat = true
+
+[node name="OptionsMenu" type="Control" parent="MainGame"]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureRect" type="TextureRect" parent="MainGame/OptionsMenu"]
+layout_mode = 0
+offset_left = 317.0
+offset_top = 127.0
+offset_right = 808.0
+offset_bottom = 536.0
+texture = ExtResource("23_htxhm")
+expand_mode = 1
+
+[node name="BtnAutoCombat" type="Button" parent="MainGame/OptionsMenu"]
+layout_mode = 0
+offset_left = 374.0
+offset_top = 167.0
+offset_right = 484.0
+offset_bottom = 280.0
+icon = ExtResource("24_jq2sk")
+flat = true
+expand_icon = true
+
+[node name="BtnSound" type="Button" parent="MainGame/OptionsMenu"]
+layout_mode = 0
+offset_left = 506.0
+offset_top = 167.0
+offset_right = 622.0
+offset_bottom = 286.0
+icon = ExtResource("25_4k2k6")
+flat = true
+expand_icon = true
+
+[node name="BtnAbout" type="Button" parent="MainGame/OptionsMenu"]
+layout_mode = 0
+offset_left = 639.0
+offset_top = 169.0
+offset_right = 751.0
+offset_bottom = 282.0
+icon = ExtResource("26_0rl1p")
+flat = true
+expand_icon = true
+
+[node name="BtnFloor" type="Button" parent="MainGame/OptionsMenu"]
+layout_mode = 0
+offset_left = 374.0
+offset_top = 281.0
+offset_right = 485.0
+offset_bottom = 395.0
+icon = ExtResource("27_ok6jj")
+flat = true
+expand_icon = true
+
+[node name="BtnVision" type="Button" parent="MainGame/OptionsMenu"]
+layout_mode = 0
+offset_left = 507.0
+offset_top = 281.0
+offset_right = 620.0
+offset_bottom = 397.0
+icon = ExtResource("28_facbu")
+flat = true
+expand_icon = true
+
+[node name="BtnView" type="Button" parent="MainGame/OptionsMenu"]
+layout_mode = 0
+offset_left = 638.0
+offset_top = 282.0
+offset_right = 750.0
+offset_bottom = 397.0
+icon = ExtResource("29_b1qrp")
+flat = true
+expand_icon = true
+
+[node name="BtnLoadGame" type="Button" parent="MainGame/OptionsMenu"]
+layout_mode = 0
+offset_left = 374.0
+offset_top = 395.0
+offset_right = 484.0
+offset_bottom = 508.0
+icon = ExtResource("30_come4")
+flat = true
+expand_icon = true
+
+[node name="BtnSaveGame" type="Button" parent="MainGame/OptionsMenu"]
+layout_mode = 0
+offset_left = 506.0
+offset_top = 395.0
+offset_right = 617.0
+offset_bottom = 508.0
+icon = ExtResource("31_h8e4i")
+flat = true
+expand_icon = true
+
+[node name="BtnExitGame" type="Button" parent="MainGame/OptionsMenu"]
+layout_mode = 0
+offset_left = 638.0
+offset_top = 395.0
+offset_right = 746.0
+offset_bottom = 511.0
+icon = ExtResource("32_4lmeg")
+flat = true
+expand_icon = true
+
+[node name="Player" parent="MainGame" instance=ExtResource("37_facbu")]
+transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 159.172, -0.0164433, 102.255)
+
+[node name="Guilds" type="Control" parent="."]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("44_f6a44")
+
+[node name="TextureRect" type="TextureRect" parent="Guilds"]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("45_0cbny")
+expand_mode = 1
+
+[node name="Dead" type="Control" parent="."]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("35_ok6jj")
+
+[node name="TextureRect" type="TextureRect" parent="Dead"]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("47_f6a44")
+expand_mode = 1
+
+[node name="EditMenu" type="Panel" parent="."]
+visible = false
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("53_abqjc")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="EditMenu"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="PositionLabel" type="Label" parent="EditMenu/VBoxContainer"]
+layout_mode = 2
+text = "Editing Tile:  X: 0   Y: 0"
+
+[node name="Type" type="HBoxContainer" parent="EditMenu/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="EditMenu/VBoxContainer/Type"]
+layout_mode = 2
+text = "Type (0-3):"
+
+[node name="SpinBox" type="SpinBox" parent="EditMenu/VBoxContainer/Type"]
+layout_mode = 2
+
+[node name="Sprite" type="HBoxContainer" parent="EditMenu/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="EditMenu/VBoxContainer/Sprite"]
+layout_mode = 2
+text = "Sprite (0-7):"
+
+[node name="SpinBox" type="SpinBox" parent="EditMenu/VBoxContainer/Sprite"]
+layout_mode = 2
+
+[node name="Texture" type="HBoxContainer" parent="EditMenu/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="EditMenu/VBoxContainer/Texture"]
+layout_mode = 2
+text = "Texture ID:"
+
+[node name="OptionButton" type="OptionButton" parent="EditMenu/VBoxContainer/Texture"]
+layout_mode = 2
+
+[node name="North" type="HBoxContainer" parent="EditMenu/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="EditMenu/VBoxContainer/North"]
+layout_mode = 2
+text = "North Wall"
+
+[node name="CheckBox" type="CheckBox" parent="EditMenu/VBoxContainer/North"]
+layout_mode = 2
+
+[node name="West" type="HBoxContainer" parent="EditMenu/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="EditMenu/VBoxContainer/West"]
+layout_mode = 2
+text = "West Wall"
+
+[node name="CheckBox" type="CheckBox" parent="EditMenu/VBoxContainer/West"]
+layout_mode = 2
+
+[node name="Second" type="HBoxContainer" parent="EditMenu/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="EditMenu/VBoxContainer/Second"]
+layout_mode = 2
+text = "Second Floor"
+
+[node name="CheckBox" type="CheckBox" parent="EditMenu/VBoxContainer/Second"]
+layout_mode = 2
+
+[node name="SaveEdits" type="Button" parent="EditMenu/VBoxContainer"]
+layout_mode = 2
+text = "Save Changes"
+
+[node name="ExportButton" type="Button" parent="EditMenu/VBoxContainer"]
+layout_mode = 2
+text = "Export Map"
+
+[node name="TexturePaintMenu" type="Panel" parent="."]
+visible = false
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("52_6iyjs")
+
+[node name="PositionLabel" type="Label" parent="TexturePaintMenu"]
+layout_mode = 2
+offset_right = 165.0
+offset_bottom = 23.0
+text = "Editing Tile:  X: 0   Y: 0"
+
+[node name="OptionButton" type="OptionButton" parent="TexturePaintMenu"]
+layout_mode = 2
+offset_right = 28.0
+offset_bottom = 24.0
+
+[node name="mapDatabase" type="SQLite" parent="." groups=["mapDatabases"]]
+unique_name_in_owner = true
+database = ExtResource("52_abqjc")
+script = ExtResource("50_hrvbo")
+
+[node name="mapDatabaseNew" type="SQLite" parent="." groups=["mapDatabases"]]
+unique_name_in_owner = true
+database = ExtResource("52_abqjc")
+script = ExtResource("50_hrvbo")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 182.262, 251.773, 204.271)
+light_energy = 5.101
+light_indirect_energy = 16.0
+light_angular_distance = 5.5
+light_bake_mode = 1
+sky_mode = 1
+
+[connection signal="gui_input" from="Intro" to="Intro" method="_on_gui_input"]
+[connection signal="ready" from="Intro" to="Intro" method="_on_ready"]
+[connection signal="finished" from="Intro/VideoStreamPlayer" to="Intro" method="_on_video_stream_player_finished"]
+[connection signal="gui_input" from="Intro/VideoStreamPlayer" to="Intro" method="_on_video_stream_player_gui_input"]
+[connection signal="pressed" from="MainMenu/BtnPlayGame" to="MainMenu" method="_on_btn_play_game_pressed"]
+[connection signal="pressed" from="MainMenu/BtnNewGame" to="MainMenu" method="_on_btn_new_game_pressed"]
+[connection signal="pressed" from="MainMenu/BtnNewCharacter" to="MainMenu" method="_on_btn_new_character_pressed"]
+[connection signal="pressed" from="MainMenu/BtnQuit" to="MainMenu" method="_on_btn_quit_pressed"]
+[connection signal="pressed" from="MainMenu/BtnIntro" to="MainMenu" method="_on_btn_intro_pressed"]
+[connection signal="pressed" from="NewChar/BtnHuman" to="NewChar" method="_on_btn_human_pressed"]
+[connection signal="pressed" from="NewChar/BtnHair" to="NewChar" method="_on_btn_hair_pressed"]
+[connection signal="pressed" from="NewChar/BtnFinishChar" to="NewChar" method="_on_btn_finish_char_pressed"]
+[connection signal="pressed" from="NewChar/BtnDwarf" to="NewChar" method="_on_btn_dwarf_pressed"]
+[connection signal="pressed" from="NewChar/BtnElf" to="NewChar" method="_on_btn_elf_pressed"]
+[connection signal="pressed" from="NewChar/BtnMale" to="NewChar" method="_on_btn_male_pressed"]
+[connection signal="pressed" from="NewChar/BtnReRoll" to="NewChar" method="_on_btn_re_roll_pressed"]
+[connection signal="pressed" from="NewChar/BtnFemale" to="NewChar" method="_on_btn_female_pressed"]
+[connection signal="pressed" from="NewChar/Finished/BtnDoneYes" to="NewChar" method="_on_btn_done_yes_pressed"]
+[connection signal="pressed" from="NewChar/Finished/BtnDoneNo" to="NewChar" method="_on_btn_done_no_pressed"]
+[connection signal="mouse_entered" from="NewCharTown/Huts/BtnBlacksmith" to="NewCharTown" method="_on_btn_blacksmith_mouse_entered"]
+[connection signal="mouse_exited" from="NewCharTown/Huts/BtnBlacksmith" to="NewCharTown" method="_on_btn_mouse_exited"]
+[connection signal="pressed" from="NewCharTown/Huts/BtnBlacksmith" to="NewCharTown" method="_on_btn_blacksmith_pressed"]
+[connection signal="mouse_entered" from="NewCharTown/Huts/BtnGeneralStore" to="NewCharTown" method="_on_btn_general_store_mouse_entered"]
+[connection signal="mouse_exited" from="NewCharTown/Huts/BtnGeneralStore" to="NewCharTown" method="_on_btn_mouse_exited"]
+[connection signal="pressed" from="NewCharTown/Huts/BtnGeneralStore" to="NewCharTown" method="_on_btn_general_store_pressed"]
+[connection signal="mouse_entered" from="NewCharTown/Huts/BtnLeaveVillage" to="NewCharTown" method="_on_btn_leave_village_mouse_entered"]
+[connection signal="mouse_exited" from="NewCharTown/Huts/BtnLeaveVillage" to="NewCharTown" method="_on_btn_mouse_exited"]
+[connection signal="pressed" from="NewCharTown/Huts/BtnLeaveVillage" to="NewCharTown" method="_on_btn_leave_village_pressed"]
+[connection signal="mouse_entered" from="NewCharTown/Seaside/TextureRect/BtnBlacksmith" to="NewCharTown" method="_on_btn_blacksmith_mouse_entered"]
+[connection signal="mouse_exited" from="NewCharTown/Seaside/TextureRect/BtnBlacksmith" to="NewCharTown" method="_on_btn_mouse_exited"]
+[connection signal="pressed" from="NewCharTown/Seaside/TextureRect/BtnBlacksmith" to="NewCharTown" method="_on_btn_blacksmith_pressed"]
+[connection signal="mouse_entered" from="NewCharTown/Seaside/TextureRect/BtnGeneralStore" to="NewCharTown" method="_on_btn_general_store_mouse_entered"]
+[connection signal="mouse_exited" from="NewCharTown/Seaside/TextureRect/BtnGeneralStore" to="NewCharTown" method="_on_btn_mouse_exited"]
+[connection signal="pressed" from="NewCharTown/Seaside/TextureRect/BtnGeneralStore" to="NewCharTown" method="_on_btn_general_store_pressed"]
+[connection signal="mouse_entered" from="NewCharTown/Seaside/TextureRect/BtnLeaveVillage" to="NewCharTown" method="_on_btn_leave_village_mouse_entered"]
+[connection signal="mouse_exited" from="NewCharTown/Seaside/TextureRect/BtnLeaveVillage" to="NewCharTown" method="_on_btn_mouse_exited"]
+[connection signal="pressed" from="NewCharTown/Seaside/TextureRect/BtnLeaveVillage" to="NewCharTown" method="_on_btn_leave_village_pressed"]
+[connection signal="mouse_entered" from="NewCharTown/Seaside/BtnBlacksmith" to="NewCharTown" method="_on_btn_blacksmith_mouse_entered"]
+[connection signal="mouse_exited" from="NewCharTown/Seaside/BtnBlacksmith" to="NewCharTown" method="_on_btn_mouse_exited"]
+[connection signal="pressed" from="NewCharTown/Seaside/BtnBlacksmith" to="NewCharTown" method="_on_btn_blacksmith_pressed"]
+[connection signal="mouse_entered" from="NewCharTown/Seaside/BtnGeneralStore" to="NewCharTown" method="_on_btn_general_store_mouse_entered"]
+[connection signal="mouse_exited" from="NewCharTown/Seaside/BtnGeneralStore" to="NewCharTown" method="_on_btn_mouse_exited"]
+[connection signal="pressed" from="NewCharTown/Seaside/BtnGeneralStore" to="NewCharTown" method="_on_btn_general_store_pressed"]
+[connection signal="mouse_entered" from="NewCharTown/Seaside/BtnLeaveVillage" to="NewCharTown" method="_on_btn_leave_village_mouse_entered"]
+[connection signal="mouse_exited" from="NewCharTown/Seaside/BtnLeaveVillage" to="NewCharTown" method="_on_btn_mouse_exited"]
+[connection signal="pressed" from="NewCharTown/Seaside/BtnLeaveVillage" to="NewCharTown" method="_on_btn_leave_village_pressed"]
+[connection signal="mouse_entered" from="NewCharTown/Cave/BtnBlacksmith" to="NewCharTown" method="_on_btn_blacksmith_mouse_entered"]
+[connection signal="mouse_exited" from="NewCharTown/Cave/BtnBlacksmith" to="NewCharTown" method="_on_btn_mouse_exited"]
+[connection signal="pressed" from="NewCharTown/Cave/BtnBlacksmith" to="NewCharTown" method="_on_btn_blacksmith_pressed"]
+[connection signal="mouse_entered" from="NewCharTown/Cave/BtnGeneralStore" to="NewCharTown" method="_on_btn_general_store_mouse_entered"]
+[connection signal="mouse_exited" from="NewCharTown/Cave/BtnGeneralStore" to="NewCharTown" method="_on_btn_mouse_exited"]
+[connection signal="pressed" from="NewCharTown/Cave/BtnGeneralStore" to="NewCharTown" method="_on_btn_general_store_pressed"]
+[connection signal="mouse_entered" from="NewCharTown/Cave/BtnLeaveVillage" to="NewCharTown" method="_on_btn_leave_village_mouse_entered"]
+[connection signal="mouse_exited" from="NewCharTown/Cave/BtnLeaveVillage" to="NewCharTown" method="_on_btn_mouse_exited"]
+[connection signal="pressed" from="NewCharTown/Cave/BtnLeaveVillage" to="NewCharTown" method="_on_btn_leave_village_pressed"]
+[connection signal="mouse_entered" from="NewCharTown/NewCave/BtnBlacksmith" to="NewCharTown" method="_on_btn_blacksmith_mouse_entered"]
+[connection signal="mouse_exited" from="NewCharTown/NewCave/BtnBlacksmith" to="NewCharTown" method="_on_btn_mouse_exited"]
+[connection signal="pressed" from="NewCharTown/NewCave/BtnBlacksmith" to="NewCharTown" method="_on_btn_blacksmith_pressed"]
+[connection signal="mouse_entered" from="NewCharTown/NewCave/BtnGeneralStore" to="NewCharTown" method="_on_btn_general_store_mouse_entered"]
+[connection signal="mouse_exited" from="NewCharTown/NewCave/BtnGeneralStore" to="NewCharTown" method="_on_btn_mouse_exited"]
+[connection signal="pressed" from="NewCharTown/NewCave/BtnGeneralStore" to="NewCharTown" method="_on_btn_general_store_pressed"]
+[connection signal="mouse_entered" from="NewCharTown/NewCave/BtnLeaveVillage" to="NewCharTown" method="_on_btn_leave_village_mouse_entered"]
+[connection signal="mouse_exited" from="NewCharTown/NewCave/BtnLeaveVillage" to="NewCharTown" method="_on_btn_mouse_exited"]
+[connection signal="pressed" from="NewCharTown/NewCave/BtnLeaveVillage" to="NewCharTown" method="_on_btn_leave_village_pressed"]
+[connection signal="mouse_entered" from="NewCharTown/Teepee/BtnBlacksmith" to="NewCharTown" method="_on_btn_blacksmith_mouse_entered"]
+[connection signal="mouse_exited" from="NewCharTown/Teepee/BtnBlacksmith" to="NewCharTown" method="_on_btn_mouse_exited"]
+[connection signal="pressed" from="NewCharTown/Teepee/BtnBlacksmith" to="NewCharTown" method="_on_btn_blacksmith_pressed"]
+[connection signal="mouse_entered" from="NewCharTown/Teepee/BtnGeneralStore" to="NewCharTown" method="_on_btn_general_store_mouse_entered"]
+[connection signal="mouse_exited" from="NewCharTown/Teepee/BtnGeneralStore" to="NewCharTown" method="_on_btn_mouse_exited"]
+[connection signal="pressed" from="NewCharTown/Teepee/BtnGeneralStore" to="NewCharTown" method="_on_btn_general_store_pressed"]
+[connection signal="mouse_entered" from="NewCharTown/Teepee/BtnLeaveVillage" to="NewCharTown" method="_on_btn_leave_village_mouse_entered"]
+[connection signal="mouse_exited" from="NewCharTown/Teepee/BtnLeaveVillage" to="NewCharTown" method="_on_btn_mouse_exited"]
+[connection signal="pressed" from="NewCharTown/Teepee/BtnLeaveVillage" to="NewCharTown" method="_on_btn_leave_village_pressed"]
+[connection signal="mouse_entered" from="NewCharTown/Trees/BtnBlacksmith" to="NewCharTown" method="_on_btn_blacksmith_mouse_entered"]
+[connection signal="mouse_exited" from="NewCharTown/Trees/BtnBlacksmith" to="NewCharTown" method="_on_btn_mouse_exited"]
+[connection signal="pressed" from="NewCharTown/Trees/BtnBlacksmith" to="NewCharTown" method="_on_btn_blacksmith_pressed"]
+[connection signal="mouse_entered" from="NewCharTown/Trees/BtnGeneralStore" to="NewCharTown" method="_on_btn_general_store_mouse_entered"]
+[connection signal="mouse_exited" from="NewCharTown/Trees/BtnGeneralStore" to="NewCharTown" method="_on_btn_mouse_exited"]
+[connection signal="pressed" from="NewCharTown/Trees/BtnGeneralStore" to="NewCharTown" method="_on_btn_general_store_pressed"]
+[connection signal="mouse_entered" from="NewCharTown/Trees/BtnLeaveVillage" to="NewCharTown" method="_on_btn_leave_village_mouse_entered"]
+[connection signal="mouse_exited" from="NewCharTown/Trees/BtnLeaveVillage" to="NewCharTown" method="_on_btn_mouse_exited"]
+[connection signal="pressed" from="NewCharTown/Trees/BtnLeaveVillage" to="NewCharTown" method="_on_btn_leave_village_pressed"]
+[connection signal="pressed" from="NewCharTown/GeneralStore/BtnCostumeB1" to="NewCharTown" method="_on_btn_costume_b_1_pressed"]
+[connection signal="pressed" from="NewCharTown/GeneralStore/BtnCostumeB2" to="NewCharTown" method="_on_btn_costume_b_2_pressed"]
+[connection signal="pressed" from="NewCharTown/GeneralStore/BtnCostumeB3" to="NewCharTown" method="_on_btn_costume_b_3_pressed"]
+[connection signal="pressed" from="NewCharTown/GeneralStore/BtnExitShop" to="NewCharTown" method="_on_btn_exit_shop_pressed"]
+[connection signal="pressed" from="NewCharTown/BlackSmith/BtnArmourB1" to="NewCharTown" method="_on_btn_armour_b_1_pressed"]
+[connection signal="pressed" from="NewCharTown/BlackSmith/BtnArmourB2" to="NewCharTown" method="_on_btn_armour_b_2_pressed"]
+[connection signal="pressed" from="NewCharTown/BlackSmith/BtnArmourB3" to="NewCharTown" method="_on_btn_armour_b_3_pressed"]
+[connection signal="pressed" from="NewCharTown/BlackSmith/BtnExitShop" to="NewCharTown" method="_on_btn_exit_shop_pressed"]
+[connection signal="pressed" from="MainGame/Textures/BtnViewSwap" to="MainGame" method="_on_btn_view_swap_pressed"]
+[connection signal="pressed" from="MainGame/BtnLookAtItem" to="MainGame" method="_on_btn_look_at_item_pressed"]
+[connection signal="pressed" from="MainGame/BtnSettings" to="MainGame" method="_on_btn_settings_pressed"]
+[connection signal="button_down" from="MainGame/TradeGoods/BtnTradeGoodGem" to="MainGame" method="_on_btn_trade_good_gem_button_down"]
+[connection signal="button_up" from="MainGame/TradeGoods/BtnTradeGoodGem" to="MainGame" method="_on_btn_trade_good_button_up"]
+[connection signal="button_down" from="MainGame/TradeGoods/BtnTradeGoodSpice" to="MainGame" method="_on_btn_trade_good_spice_button_down"]
+[connection signal="button_up" from="MainGame/TradeGoods/BtnTradeGoodSpice" to="MainGame" method="_on_btn_trade_good_button_up"]
+[connection signal="button_down" from="MainGame/TradeGoods/BtnTradeGoodPigment" to="MainGame" method="_on_btn_trade_good_pigment_button_down"]
+[connection signal="button_up" from="MainGame/TradeGoods/BtnTradeGoodPigment" to="MainGame" method="_on_btn_trade_good_button_up"]
+[connection signal="button_down" from="MainGame/TradeGoods/BtnTradeGoodOre" to="MainGame" method="_on_btn_trade_good_ore_button_down"]
+[connection signal="button_up" from="MainGame/TradeGoods/BtnTradeGoodOre" to="MainGame" method="_on_btn_trade_good_button_up"]
+[connection signal="button_down" from="MainGame/TradeGoods/BtnTradeGoodHide" to="MainGame" method="_on_btn_trade_good_hide_button_down"]
+[connection signal="button_up" from="MainGame/TradeGoods/BtnTradeGoodHide" to="MainGame" method="_on_btn_trade_good_button_up"]
+[connection signal="button_down" from="MainGame/TradeGoods/BtnTradeGoodTar" to="MainGame" method="_on_btn_trade_good_tar_button_down"]
+[connection signal="button_up" from="MainGame/TradeGoods/BtnTradeGoodTar" to="MainGame" method="_on_btn_trade_good_button_up"]
+[connection signal="pressed" from="MainGame/ButtonSetA/BtnGuilds" to="MainGame" method="_on_btn_guilds_pressed"]
+[connection signal="gui_input" from="MainGame/OptionsMenu" to="MainGame" method="_on_options_menu_gui_input"]
+[connection signal="pressed" from="MainGame/OptionsMenu/BtnExitGame" to="MainGame" method="_on_btn_exit_game_pressed"]
+[connection signal="gui_input" from="Guilds/TextureRect" to="Guilds" method="_on_texture_rect_gui_input"]
+[connection signal="gui_input" from="Dead" to="Dead" method="_on_gui_input"]
+[connection signal="pressed" from="EditMenu/VBoxContainer/SaveEdits" to="EditMenu" method="_on_save_pressed"]
+[connection signal="pressed" from="EditMenu/VBoxContainer/ExportButton" to="EditMenu" method="_on_export_pressed"]
